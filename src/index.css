@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme{
+  --color-primary: #5044E5;
+}
+*{
+  font-weight: 500;
+  font-size: ;
+}
+
+@custom-variant dark (&:where(.dark, .dark *))
